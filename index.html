@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siraj Decorators - Premium Event Infrastructure Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <span class="logo-text">SIRAJ</span>
+                <span class="logo-subtext">Decorators</span>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
+                    <li class="nav__item dropdown">
+                        <a href="#services" class="nav__link">Services <span class="dropdown-arrow">▼</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#services">Aluminium Hanger</a></li>
+                            <li><a href="#services">German Hanger</a></li>
+                            <li><a href="#services">Round Aluminium Hanger</a></li>
+                            <li><a href="#services">Pagoda</a></li>
+                            <li><a href="#services">Watch Tower</a></li>
+                            <li><a href="#services">Barricades</a></li>
+                            <li><a href="#services">Stage Platform</a></li>
+                            <li><a href="#services">Stadium Seating</a></li>
+                            <li><a href="#services">Wooden Flooring</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav__item"><a href="#gallery" class="nav__link">Gallery</a></li>
+                    <li class="nav__item"><a href="#pricing" class="nav__link">Pricing</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">✕</div>
+            </div>
+            
+            <div class="nav__toggle" id="nav-toggle">☰</div>
+        </nav>
+    </header>
+
+    <!-- Slider Section -->
+    <section class="slider-section" id="home">
+        <main class="slider-main">
+            <ul class='slider'>
+                <li class='slider-item' style="background-image: url('https://cdn.mos.cms.futurecdn.net/dP3N4qnEZ4tCTCLq59iysd.jpg')">
+                    <div class='slider-content'>
+                        <h2 class='slider-title'>"Premium Event Solutions"</h2>
+                        <p class='slider-description'>Transform your events with our world-class German Hangers, Aluminium Structures, and complete event infrastructure solutions across India.</p>
+                        <a href="#contact" class="slider-btn">Book Now</a>
+                    </div>
+                </li>
+                <li class='slider-item' style="background-image: url('https://i.redd.it/tc0aqpv92pn21.jpg')">
+                    <div class='slider-content'>
+                        <h2 class='slider-title'>"German Hanger Excellence"</h2>
+                        <p class='slider-description'>Experience unmatched strength and style with our premium German Hanger structures, perfect for large-scale events and exhibitions.</p>
+                        <a href="#contact" class="slider-btn">Get Quote</a>
+                    </div>
+                </li>
+                <li class='slider-item' style="background-image: url('https://wharferj.files.wordpress.com/2015/11/bio_north.jpg')">
+                    <div class='slider-content'>
+                        <h2 class='slider-title'>"Complete Event Infrastructure"</h2>
+                        <p class='slider-description'>From stage platforms to stadium seating, we provide comprehensive event solutions tailored to your specific requirements.</p>
+                        <a href="#services" class="slider-btn">View Services</a>
+                    </div>
+                </li>
+                <li class='slider-item' style="background-image: url('https://images7.alphacoders.com/878/878663.jpg')">
+                    <div class='slider-content'>
+                        <h2 class='slider-title'>"Pan India Coverage"</h2>
+                        <p class='slider-description'>Serving Mumbai, Pune, Goa, Maharashtra, Gujarat and beyond with professional setup and complete on-site support.</p>
+                        <a href="#contact" class="slider-btn">Contact Us</a>
+                    </div>
+                </li>
+                <li class='slider-item' style="background-image: url('https://theawesomer.com/photos/2017/07/simon_stalenhag_the_electric_state_6.jpg')">
+                    <div class='slider-content'>
+                        <h2 class='slider-title'>"Trusted by Professionals"</h2>
+                        <p class='slider-description'>The preferred choice for event planners, production houses, and corporate clients across India for over 20 years.</p>
+                        <a href="#about" class="slider-btn">Learn More</a>
+                    </div>
+                </li>
+                <li class='slider-item' style="background-image: url('https://da.se/app/uploads/2015/09/simon-december1994.jpg')">
+                    <div class='slider-content'>
+                        <h2 class='slider-title'>"Quality & Safety First"</h2>
+                        <p class='slider-description'>Weather-resistant, customizable structures designed to meet international standards for your peace of mind.</p>
+                        <a href="#pricing" class="slider-btn">View Pricing</a>
+                    </div>
+                </li>
+            </ul>
+            <nav class='slider-nav'>
+                <ion-icon class='slider-btn-nav prev' name="arrow-back-outline"></ion-icon>
+                <ion-icon class='slider-btn-nav next' name="arrow-forward-outline"></ion-icon>
+            </nav>
+        </main>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__subtitle">About Us</span>
+                <h2 class="section__title">Siraj Decorators</h2>
+            </div>
+            <div class="about__content">
+                <div class="about__text">
+                    <p class="about__intro">Siraj Decorators is a leading event infrastructure and décor service provider, specializing in German Hangers, Aluminium Hangers, Pagoda Tents, Watch Towers, Barricades, Stage Platforms, and more.</p>
+                    <p>With decades of expertise, we deliver high-quality, customizable, and weather-resistant structures for corporate events, exhibitions, trade shows, weddings, concerts, and large-scale public gatherings.</p>
+                    <p>Our pan-India operations ensure timely setup, professional execution, and complete on-site support, making us the trusted choice for event planners, production houses, and corporate clients.</p>
+                    
+                    <a href="#contact" class="btn btn-primary">Get Started</a>
+                </div>
+                <div class="about__image">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&h=600&fit=crop" alt="Event Infrastructure" class="about__img">
+                    <div class="about__badge">
+                        <span class="badge__number">20+</span>
+                        <span class="badge__text">Years of Excellence</span>
+                    </div>
+                    <div class="about__badge about__badge--2">
+                        <span class="badge__number">500+</span>
+                        <span class="badge__text">Events Completed</span>
+                    </div>
+                    <div class="about__badge about__badge--3">
+                        <span class="badge__number">100%</span>
+                        <span class="badge__text">Client Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__subtitle">Our Services</span>
+                <h2 class="section__title">Pride in Each Service</h2>
+            </div>
+            <div class="services__grid">
+                <div class="service__card">
+                    <div class="service__icon">🏗️</div>
+                    <div class="service__content">
+                        <h3 class="service__title">Aluminium Hanger</h3>
+                        <p class="service__description">Strong, Versatile & Weatherproof Event Structures</p>
+                        <a href="#contact" class="service__link">Learn More</a>
+                    </div>
+                </div>
+                <div class="service__card featured">
+                    <div class="service__icon">🏛️</div>
+                    <div class="service__content">
+                        <h3 class="service__title">German Hanger</h3>
+                        <p class="service__description">Where Strength Meets Style</p>
+                        <a href="#contact" class="service__link">Learn More</a>
+                    </div>
+                </div>
+                <div class="service__card">
+                    <div class="service__icon">💎</div>
+                    <div class="service__content">
+                        <h3 class="service__title">Transparent Hanger</h3>
+                        <p class="service__description">Elegant, Weatherproof & Perfect for Premium Events</p>
+                        <a href="#contact" class="service__link">Learn More</a>
+                    </div>
+                </div>
+                <div class="service__card">
+                    <div class="service__icon">⛺</div>
+                    <div class="service__content">
+                        <h3 class="service__title">Pagoda</h3>
+                        <p class="service__description">Elegant & Versatile Event Structures</p>
+                        <a href="#contact" class="service__link">Learn More</a>
+                    </div>
+                </div>
+                <div class="service__card">
+                    <div class="service__icon">🏢</div>
+                    <div class="service__content">
+                        <h3 class="service__title">Watch Tower</h3>
+                        <p class="service__description">Security & Surveillance Solutions for Large Events</p>
+                        <a href="#contact" class="service__link">Learn More</a>
+                    </div>
+                </div>
+                <div class="service__card">
+                    <div class="service__icon">🚧</div>
+                    <div class="service__content">
+                        <h3 class="service__title">Barricades</h3>
+                        <p class="service__description">Crowd Control & Safety Barriers</p>
+                        <a href="#contact" class="service__link">Learn More</a>
+                    </div>
+                </div>
+                <div class="service__card">
+                    <div class="service__icon">🎭</div>
+                    <div class="service__content">
+                        <h3 class="service__title">Stage Platform</h3>
+                        <p class="service__description">Professional Stage Solutions as per Requirement</p>
+                        <a href="#contact" class="service__link">Learn More</a>
+                    </div>
+                </div>
+                <div class="service__card">
+                    <div class="service__icon">🪑</div>
+                    <div class="service__content">
+                        <h3 class="service__title">Stadium Seating</h3>
+                        <p class="service__description">Comfortable & Safe Seating Arrangements</p>
+                        <a href="#contact" class="service__link">Learn More</a>
+                    </div>
+                </div>
+                <div class="service__card">
+                    <div class="service__icon">🪵</div>
+                    <div class="service__content">
+                        <h3 class="service__title">Wooden Flooring</h3>
+                        <p class="service__description">Premium Flooring Solutions for Events</p>
+                        <a href="#contact" class="service__link">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing section" id="pricing">
+        <div class="container">
+            <div class="pricing__layout">
+                <div class="pricing__sidebar">
+                    <span class="section__subtitle">Our Pricing</span>
+                    <h2 class="section__title">Best B2B Wholesale Pricing</h2>
+                    <p class="pricing__intro">We offer competitive wholesale pricing for bulk and repeat B2B orders across India.</p>
+                    <a href="#contact" class="btn btn-primary">Get All Prices</a>
+                </div>
+                
+                <div class="pricing__list">
+                    <div class="pricing__item">
+                        <div class="pricing__info">
+                            <h3>Aluminium Hanger</h3>
+                            <span class="pricing__meta">On Rent</span>
+                        </div>
+                        <div class="pricing__value">10M to 60M Span</div>
+                    </div>
+                    
+                    <div class="pricing__item featured">
+                        <div class="pricing__info">
+                            <h3>German Hanger</h3>
+                            <span class="pricing__meta">On Rent • Popular</span>
+                        </div>
+                        <div class="pricing__value">10M to 60M Span</div>
+                    </div>
+                    
+                    <div class="pricing__item">
+                        <div class="pricing__info">
+                            <h3>Transparent Hanger</h3>
+                            <span class="pricing__meta">On Rent</span>
+                        </div>
+                        <div class="pricing__value">10M to 60M Span</div>
+                    </div>
+                    
+                    <div class="pricing__item">
+                        <div class="pricing__info">
+                            <h3>Pagoda</h3>
+                            <span class="pricing__meta">On Rent</span>
+                        </div>
+                        <div class="pricing__value">5M Span</div>
+                    </div>
+                    
+                    <div class="pricing__item">
+                        <div class="pricing__info">
+                            <h3>Stage Platform</h3>
+                            <span class="pricing__meta">On Rent</span>
+                        </div>
+                        <div class="pricing__value">Custom Size</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__subtitle">Our Work</span>
+                <h2 class="section__title">Gallery</h2>
+            </div>
+            <div class="gallery__grid">
+                <div class="gallery__item">
+                    <div class="gallery__image">
+                        <span class="gallery__icon">📸</span>
+                        <p>Aluminium Hanger</p>
+                    </div>
+                </div>
+                <div class="gallery__item">
+                    <div class="gallery__image">
+                        <span class="gallery__icon">📸</span>
+                        <p>German Hanger</p>
+                    </div>
+                </div>
+                <div class="gallery__item">
+                    <div class="gallery__image">
+                        <span class="gallery__icon">📸</span>
+                        <p>Transparent Hanger</p>
+                    </div>
+                </div>
+                <div class="gallery__item">
+                    <div class="gallery__image">
+                        <span class="gallery__icon">📸</span>
+                        <p>Pagoda</p>
+                    </div>
+                </div>
+                <div class="gallery__item">
+                    <div class="gallery__image">
+                        <span class="gallery__icon">📸</span>
+                        <p>Stadium Seating</p>
+                    </div>
+                </div>
+                <div class="gallery__item">
+                    <div class="gallery__image">
+                        <span class="gallery__icon">📸</span>
+                        <p>Watch Tower</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta section">
+        <div class="container">
+            <div class="cta__content">
+                <h2 class="cta__title">Book A German Hanger For Weddings / Events</h2>
+                <p class="cta__description">Get premium event infrastructure solutions at competitive B2B prices</p>
+                <a href="#contact" class="btn btn-primary btn-lg">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog section">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__subtitle">Latest Updates</span>
+                <h2 class="section__title">Siraj - German Hanger For Rent Blog</h2>
+            </div>
+            <div class="blog__content">
+                <p>When planning a large-scale event, the success of your setup depends on choosing the right infrastructure. At <strong>Siraj Decorators</strong>, we provide premium <strong>German Hanger Tent rentals</strong> across India, offering safe, durable, and customizable structures for exhibitions, weddings, corporate events, trade fairs, film productions, and government functions.</p>
+                <p>With more than 20 years of experience in event infrastructure, we understand the importance of combining safety, flexibility, and style. Our German Hanger Tents are designed to meet international standards while being adaptable to diverse event needs, making us the trusted partner for <strong>B2B event agencies, corporates, and institutions</strong>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__subtitle">Get in Touch</span>
+                <h2 class="section__title">Contact Us</h2>
+            </div>
+            <div class="contact__grid">
+                <div class="contact__info">
+                    <div class="contact__item">
+                        <div class="contact__icon">📍</div>
+                        <div class="contact__text">
+                            <h3>Address</h3>
+                            <p>Mumbai, India</p>
+                        </div>
+                    </div>
+                    <div class="contact__item">
+                        <div class="contact__icon">📞</div>
+                        <div class="contact__text">
+                            <h3>Phone</h3>
+                            <p>9823996786 / 9922666786</p>
+                        </div>
+                    </div>
+                    <div class="contact__item">
+                        <div class="contact__icon">📧</div>
+                        <div class="contact__text">
+                            <h3>Email</h3>
+                            <p>siraj.decorators786@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact__social">
+                        <a href="#" class="social__link">Google Reviews ⭐</a>
+                    </div>
+                </div>
+                <div class="contact__form">
+                    <form id="contactForm">
+                        <div class="form__group">
+                            <input type="text" class="form__input" placeholder="Your Name" required>
+                        </div>
+                        <div class="form__group">
+                            <input type="email" class="form__input" placeholder="Your Email" required>
+                        </div>
+                        <div class="form__group">
+                            <input type="tel" class="form__input" placeholder="Your Phone" required>
+                        </div>
+                        <div class="form__group">
+                            <select class="form__input" required>
+                                <option value="">Select Service</option>
+                                <option value="aluminium">Aluminium Hanger</option>
+                                <option value="german">German Hanger</option>
+                                <option value="transparent">Transparent Hanger</option>
+                                <option value="pagoda">Pagoda</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form__group">
+                            <textarea class="form__input" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3 class="footer__title">SIRAJ Decorators</h3>
+                    <p class="footer__description">Premium Event Infrastructure Solutions across India</p>
+                </div>
+                <div class="footer__section">
+                    <h4 class="footer__subtitle">Quick Links</h4>
+                    <ul class="footer__links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer__section">
+                    <h4 class="footer__subtitle">Services</h4>
+                    <ul class="footer__links">
+                        <li><a href="#services">Aluminium Hanger</a></li>
+                        <li><a href="#services">German Hanger</a></li>
+                        <li><a href="#services">Pagoda</a></li>
+                        <li><a href="#services">Stage Platform</a></li>
+                    </ul>
+                </div>
+                <div class="footer__section">
+                    <h4 class="footer__subtitle">Contact Info</h4>
+                    <ul class="footer__links">
+                        <li>Mumbai, India</li>
+                        <li>9823996786 / 9922666786</li>
+                        <li>siraj.decorators786@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2025 Siraj Decorators | All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
